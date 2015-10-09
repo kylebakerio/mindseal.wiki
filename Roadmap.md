@@ -1,6 +1,6 @@
 Always refer to the waffle for more active development info:
 
-CURRENT:
+CURRENT:<br/>
 2. deck sharing functionality 
   -query/show shared decks (full stack) 8-12 hrs
   -add deck to shared decks (full stack) 4 hours
