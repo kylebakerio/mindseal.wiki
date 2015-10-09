@@ -1,11 +1,10 @@
 Always refer to the waffle for more active development info:
 
-CURRENT:<br/>
-2. deck sharing functionality 
+1. deck sharing functionality 
   -query/show shared decks (full stack) 8-12 hrs
   -add deck to shared decks (full stack) 4 hours
 
-3. d3 in dashboards
+2. d3 in dashboards
   -6 hours basic implementation
   -6 hours refining
   -6 hours polishing?
@@ -24,23 +23,23 @@ CURRENT:<br/>
   -0,1,2,3 for rating
   -2-4 hours?
 
-9. machine learning algorithm upgrades
+3. machine learning algorithm upgrades
   -auto adjust users' own defaults
   -anonymous usage stats -> baseline newuser default adjustment
 
 
 
 
-5. import/export from anki
+4. import/export from anki
   -4-8 hours?
 
-6. flesh out the settings page
+5. flesh out the settings page
   -6hrs
 
-7. wysiwig cards
+6. wysiwig cards
   -???
 
-8. deck editor screen
+7. deck editor screen
   -lots more d3 deck stats could go here that would be distracting
 
 
