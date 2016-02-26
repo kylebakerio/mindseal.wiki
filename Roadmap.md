@@ -1,4 +1,4 @@
-Always refer to the waffle for more active development info:
+This page is very out of date. Refer to [waffle](https://waffle.io/finetype/mindseal)
 
 1. deck sharing functionality 
   -query/show shared decks (full stack) 8-12 hrs
@@ -26,9 +26,6 @@ Always refer to the waffle for more active development info:
 3. machine learning algorithm upgrades
   -auto adjust users' own defaults
   -anonymous usage stats -> baseline newuser default adjustment
-
-
-
 
 4. import/export from anki
   -4-8 hours?
