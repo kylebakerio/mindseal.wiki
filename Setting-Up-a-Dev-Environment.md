@@ -12,8 +12,8 @@ To connect to it, you will need a db connection string. You'll need to request a
 The process for contributing is to fork this repo, clone it locally, and then to create a feature branch, following the name convention `githubusername_MM-DD-YYYY_feature-description`. 
 
 When you're ready to contribute it you should:
-Pull THIS repo's develop branch into your local develop branch to make sure it is up to date
-then, `git checkout develop`
-then, `git merge <feature-branch>` into your develop branch.
-handle merge conflicts, if any.
-then submit your pull request.
+*Pull THIS repo's develop branch into your local develop branch to make sure it is up to date
+*then, `git checkout develop`
+*then, `git merge <feature-branch>` into your develop branch.
+*handle merge conflicts, if any.
+*then submit your pull request.
