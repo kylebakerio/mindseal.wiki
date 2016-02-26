@@ -1,3 +1,5 @@
+This is not accurate, and we will **NOT** use this process. However, I will borrow some stuff from here later, so I'm leaving it for now.
+
 # Contributing
 
 ## General Workflow
