@@ -1,7 +1,7 @@
-`fork this repo.`
-`git clone <your fork of the repo>`
-`npm install`
-`nodemon server.js`
+    fork this repo.
+    git clone <your fork of the repo>
+    npm install
+    nodemon server.js
 
 You can now access the site on localhost:6060
 
