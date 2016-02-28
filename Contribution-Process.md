@@ -1,5 +1,7 @@
 This is not accurate, and we will **NOT** use this process. However, I will borrow some stuff from here later, so I'm leaving it for now.
 
+To consider: https://github.com/waffleio/waffle.io/wiki/Recommended-Workflow-Using-Pull-Requests-&-Automatic-Work-Tracking
+
 # Contributing
 
 ## General Workflow
