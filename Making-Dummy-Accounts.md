@@ -1,0 +1,1 @@
+Just make your password 'tespt'. We'll periodically clean up accounts with the hash of that password.
