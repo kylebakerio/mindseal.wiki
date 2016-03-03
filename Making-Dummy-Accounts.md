@@ -1,1 +1,1 @@
-Just make your password 'tesptp', and your username contains '-q-'. We'll periodically clean up accounts with the hash of that password and a regex recognition of that username.
+Just make your password 'testq', and your username contains '--q'. We'll periodically clean up accounts with the hash of that password and a regex recognition of that username.
